@@ -6,7 +6,7 @@ Most of my work sits across **operations, people analytics, and business intelli
 
 ```yaml
 based_in:    Boston, MA (open to relocating anywhere in the US)
-looking_for: Full-time Data Analyst / Business Analyst roles
+looking_for: Full-time Analyst roles
 strongest:   SQL (window functions, CTEs), Python (Pandas), Power BI, Excel, Streamlit
 learning:    Snowflake, Microsoft Fabric, experimentation & A/B testing
 fun_fact:    Trekking, traveling, exploring new places, and night-sky astrophotography
