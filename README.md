@@ -1,5 +1,14 @@
-⭐ About Me:
-<br><br>🔭 I’m currently working on: End-to-end SQL & Python analytics warehouses, automated data-quality validation pipelines, and interactive Power BI & Streamlit dashboards<br><br>👯 I’m looking to collaborate on: Business & people analytics projects, automated ETL/reporting workflows, and applied AI analytics tools<br><br>🤝 I’m looking for help with: Enterprise cloud warehousing (Snowflake & Microsoft Fabric) and large-scale BI semantic modeling<br><br>🌱 I’m currently learning: Advanced SQL query optimization, experimentation & A/B testing, and predictive forecasting<br><br>💬 Ask me about: SQL, Python, Power BI, Tableau, Excel, Microsoft Fabric, People Analytics, or operational cohort modeling<br><br>⚡ Fun fact: I love trekking, traveling, exploring new places, and capturing night-sky astrophotography.
+## About me
+
+I'm a Data & Business Analyst holding an **MS in Computer Science from Boston University**. I focus on the practical middle of the analytics stack: turning raw operational records into trustworthy data models, writing automated validation checks that catch anomalies early, and building decision-ready dashboards that teams rely on every day.
+
+Most of my work sits across **operations, people analytics, and business intelligence** - including serving as a **Data Analyst & Project Coordinator** at **Community Dreams Foundation** and an **Operations Analyst** at **Boston University** - with side projects in flight pricing, healthcare ETL, and real-time geospatial risk modeling.
+
+```yaml
+based_in:    Boston, MA (open to relocating anywhere in the US)
+looking_for: Full-time Data Analyst / Business Analyst roles
+strongest:   SQL (window functions, CTEs), Python (Pandas), Power BI, Excel, Streamlit
+learning:    Snowflake, Microsoft Fabric, experimentation & A/B testing
 
 
 ## 🌐 Socials:
