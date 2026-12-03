@@ -2,7 +2,7 @@
 
 I'm a Data & Business Analyst holding an **MS in Computer Science from Boston University**. I focus on the practical middle of the analytics stack: turning raw operational records into trustworthy data models, writing automated validation checks that catch anomalies early, and building decision-ready dashboards that teams rely on every day.
 
-Most of my work sits across **operations, people analytics, and business intelligence**—including previous roles as a **Data Analyst & Project Coordinator** at **Community Dreams Foundation** and an **Operations Analyst** at **Boston University**—with projects in flight pricing, healthcare ETL, and real-time geospatial risk modeling.
+Most of my work sits across **operations, people analytics, and business intelligence** - including previous roles as a **Data Analyst & Project Coordinator** at **Community Dreams Foundation** and an **Operations Analyst** at **Boston University** - with projects in flight pricing, healthcare ETL, and real-time geospatial risk modeling.
 
 ```yaml
 based_in:    Boston, MA (open to relocating anywhere in the US)
