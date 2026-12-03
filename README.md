@@ -14,89 +14,122 @@ fun_fact:    Trekking, traveling, exploring new places, and night-sky astrophoto
 
 ---
 
-## Featured projects
+## 🚀 Featured Projects:
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="[https://github.com/Avinash-1902/people-analytics-platform](https://github.com/Avinash-1902/people-analytics-platform)" target="_blank">People Analytics Platform</a></h3>
-      <p>Full-cycle recruiting analytics warehouse and Streamlit dashboard built to diagnose funnel drop-offs, stage latency, and SLA bottlenecks from raw ATS logs.</p>
+      <h3><a href="https://github.com/Avinash-1902/people-analytics-platform">People Analytics Platform</a></h3>
+      <p>End-to-end recruiting analytics warehouse and interactive dashboard tracking full-cycle funnel conversion, stage latency, and SLA bottlenecks from raw ATS logs.</p>
       <ul>
-        <li><b>Data Model:</b> Structured a normalized SQLite warehouse using SQL window functions and CTEs to track stage-to-stage conversion</li>
-        <li><b>Data Quality:</b> Enforced automated <code>pytest</code> validation suites and a full data dictionary to catch anomalous timestamps before load</li>
-        <li><b>Decision Output:</b> Built interactive Plotly funnel charts and automated time-in-stage SLA alerts to flag recruiting bottlenecks</li>
+        <li>SQLite warehouse built with <b>window functions &amp; CTEs</b></li>
+        <li>Automated <b>pytest</b> data-quality assertions gating loads</li>
+        <li>Interactive <b>Streamlit + Plotly</b> funnel &amp; bottleneck views</li>
       </ul>
-      <p><b>Tech Stack:</b> Python · SQL (SQLite, CTEs, Window Functions) · Streamlit · Plotly · pytest</p>
       <p>
-        <img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)" />
-        <img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)" />
-        <img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)" />
-        <img src="[https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)" />
-        <img src="[https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="[https://github.com/Avinash-1902/flight-price-analysis-boston-florida-](https://github.com/Avinash-1902/flight-price-analysis-boston-florida-)" target="_blank">Flight Price Analysis (Boston → Florida)</a></h3>
-      <p>Automated fare-tracking ETL pipeline and Power BI dashboard evaluating airline pricing spreads, carrier competitiveness, and route volatility across 4 major corridors.</p>
+      <h3><a href="https://github.com/Avinash-1902/flight-price-analysis-boston-florida-">Flight Price Analysis (Boston → Florida)</a></h3>
+      <p>Dynamic web-scraping ETL pipeline and Power BI dashboard comparing airline pricing, carrier spreads, and route volatility across Boston-to-Florida corridors.</p>
       <ul>
-        <li><b>Ingestion:</b> Built a dynamic Python web-scraping pipeline to extract commercial airfare snapshots across 4 Boston-to-Florida routes</li>
-        <li><b>Transformation:</b> Standardized carrier, fare-class, and departure-window series in Pandas to compute route-level price volatility</li>
-        <li><b>Decision Output:</b> Delivered an interactive Power BI dashboard comparing carrier spreads and optimal booking windows</li>
+        <li>Automated fare extraction across <b>4 major routes</b></li>
+        <li>Cleaned &amp; structured pricing series in <b>Pandas</b></li>
+        <li>Interactive <b>Power BI</b> dashboard for route &amp; carrier comparison</li>
       </ul>
-      <p><b>Tech Stack:</b> Python · Pandas · Power BI · Jupyter Notebook · Web Scraping ETL</p>
       <p>
-        <img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)" />
-        <img src="[https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)" />
-        <img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)" />
-        <img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+        <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="[https://github.com/Avinash-1902/seismic-risk-pipeline](https://github.com/Avinash-1902/seismic-risk-pipeline)" target="_blank">Real-Time Seismic Risk Pipeline</a></h3>
-      <p>Streaming Python geospatial pipeline that ingests live USGS seismic feeds and scores regional hazard severity in real time.</p>
+      <h3><a href="https://github.com/Avinash-1902/seismic-risk-pipeline">Real-Time Seismic Risk Pipeline</a></h3>
+      <p>End-to-end Python geospatial pipeline ingesting, parsing, and scoring live global seismic activity from USGS feeds.</p>
       <ul>
-        <li><b>Ingestion:</b> Parsed 1,500+ live GeoJSON event records from the USGS API into structured Pandas DataFrames</li>
-        <li><b>Risk Modeling:</b> Engineered a quantile-based <i>Surface Risk Score</i> combining magnitude, depth, and spatial clustering</li>
-        <li><b>Decision Output:</b> Isolated the top 10% highest-threat seismic anomalies for automated geospatial risk mapping</li>
+        <li>Ingests <b>1,500+ live GeoJSON records</b> via USGS API</li>
+        <li>Quantile-based <b>Surface Risk Score</b> statistical model</li>
+        <li>Isolates the <b>top 10%</b> highest-threat seismic anomalies</li>
       </ul>
-      <p><b>Tech Stack:</b> Python · Pandas · USGS REST API · GeoJSON · Statistical Modeling</p>
       <p>
-        <img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)" />
-        <img src="[https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)" />
-        <img src="[https://img.shields.io/badge/GeoJSON-0F766E?style=for-the-badge](https://img.shields.io/badge/GeoJSON-0F766E?style=for-the-badge)" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+        <img src="https://img.shields.io/badge/GeoJSON-0F766E?style=for-the-badge" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="[https://github.com/Avinash-1902/healthdata-pipeline-engine](https://github.com/Avinash-1902/healthdata-pipeline-engine)" target="_blank">HealthData Pipeline Engine</a></h3>
-      <p>Automated browser-extraction and ETL engine built to turn unstructured web health records into clean, analysis-ready tables.</p>
+      <h3><a href="https://github.com/Avinash-1902/healthdata-pipeline-engine">HealthData Pipeline Engine</a></h3>
+      <p>Automated browser extraction and ETL engine designed to scrape raw health records, run cleaning transformations, and output analysis-ready datasets.</p>
       <ul>
-        <li><b>Extraction:</b> Engineered a headless Playwright scraper to reliably capture dynamic, multi-page health records</li>
-        <li><b>Validation:</b> Implemented Pandas schema normalization, deduplication, and null-handling rules across raw extracts</li>
-        <li><b>Decision Output:</b> Exported standardized, query-ready datasets designed for immediate downstream BI and statistical analysis</li>
+        <li>Headless extraction engine powered by <b>Playwright</b></li>
+        <li>Schema normalization &amp; validation in <b>Pandas</b></li>
+        <li>Outputs structured, clean tables for downstream BI</li>
       </ul>
-      <p><b>Tech Stack:</b> Python · Playwright · Pandas · ETL Automation · Data Validation</p>
       <p>
-        <img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)" />
-        <img src="[https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)" />
-        <img src="[https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+        <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
       </p>
     </td>
   </tr>
 </table>
-
 <details>
-  <summary><b>More projects &amp; research</b></summary>
+<details>
+  <summary><b>📂 More Projects &amp; Research</b></summary>
   <br/>
-  <ul>
-    <li><b><a href="[https://github.com/artisticdrake/UNIGUIDE](https://github.com/artisticdrake/UNIGUIDE)">UniGuide — AI Campus Chatbot</a>:</b> 9-stage NLP and RAG pipeline (<code>spaCy</code>, <code>SentenceTransformers</code>, <code>SQLite</code>) resolving natural-language queries on university courses, schedules, and instructors.</li>
-    <li><b><a href="[https://github.com/Avinash-1902/SafeLink](https://github.com/Avinash-1902/SafeLink)">SafeLink</a>:</b> Python link-inspection and security validation utility.</li>
-    <li><b><a href="[https://github.com/Avinash-1902/Offline-Writer-Identification-Using-Handwriting-Samples-in-MATLAB](https://github.com/Avinash-1902/Offline-Writer-Identification-Using-Handwriting-Samples-in-MATLAB)">Offline Writer Identification (MATLAB)</a>:</b> Computer vision pipeline applying binarization, noise removal, edge detection, and GLCM/Gabor feature extraction to scanned handwriting samples.</li>
-  </ul>
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <h3><a href="[https://github.com/artisticdrake/UNIGUIDE](https://github.com/artisticdrake/UNIGUIDE)">UniGuide — AI Campus Chatbot</a></h3>
+        <p>9-stage NLP and RAG pipeline built to answer natural-language student queries on university courses, schedules, and instructors.</p>
+        <ul>
+          <li>Entity &amp; intent extraction powered by <b>spaCy</b></li>
+          <li>Semantic retrieval using <b>SentenceTransformers</b></li>
+          <li>Structured course &amp; schedule lookup in <b>SQLite</b></li>
+        </ul>
+        <p>
+          <img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)" />
+          <img src="[https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)" />
+          <img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)" />
+        </p>
+      </td>
+      <td width="50%" valign="top">
+        <h3><a href="[https://github.com/Avinash-1902/SafeLink](https://github.com/Avinash-1902/SafeLink)">SafeLink</a></h3>
+        <p>Automated Python link-inspection and security validation utility built to analyze URL structures and flag suspicious redirects.</p>
+        <ul>
+          <li>Automated URL parsing &amp; domain validation checks</li>
+          <li>Rule-based risk scoring for suspicious link patterns</li>
+          <li>Modular CLI and batch-inspection workflow in <b>Python</b></li>
+        </ul>
+        <p>
+          <img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)" />
+          <img src="[https://img.shields.io/badge/Security-0F766E?style=for-the-badge](https://img.shields.io/badge/Security-0F766E?style=for-the-badge)" />
+        </p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h3><a href="[https://github.com/Avinash-1902/Offline-Writer-Identification-Using-Handwriting-Samples-in-MATLAB](https://github.com/Avinash-1902/Offline-Writer-Identification-Using-Handwriting-Samples-in-MATLAB)">Offline Writer Identification (MATLAB)</a></h3>
+        <p>Computer vision and pattern-recognition pipeline identifying authorship from scanned offline handwriting samples.</p>
+        <ul>
+          <li>Preprocessing via <b>binarization, denoising &amp; edge detection</b></li>
+          <li>Texture feature extraction with <b>GLCM &amp; Gabor filters</b></li>
+          <li>Quantitative classification evaluation across writer samples</li>
+        </ul>
+        <p>
+          <img src="[https://img.shields.io/badge/MATLAB-D97706?style=for-the-badge](https://img.shields.io/badge/MATLAB-D97706?style=for-the-badge)" />
+          <img src="[https://img.shields.io/badge/Computer%20Vision-2563EB?style=for-the-badge](https://img.shields.io/badge/Computer%20Vision-2563EB?style=for-the-badge)" />
+        </p>
+      </td>
+      <td width="50%" valign="top"></td>
+    </tr>
+  </table>
 </details>
-
----
 
 ## Toolbox
 
